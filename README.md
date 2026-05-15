@@ -1,4 +1,5 @@
 ## Hi there 👋
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabelly-neves/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bgdm5SCuHSRypC0f%2FzqOA8w%3D%3D)
 
 <!--
 **Isabelly-Neves/Isabelly-Neves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
