@@ -1,6 +1,7 @@
-## Cursando Ciência da Computação
-Meu Linkedin ✨
-
+## Olá! Eu sou a Isabelly 🙂 
+### Sobre mim ✨
+Sou uma estudante do 2º período de Ciência da Computação
+### Contato
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabelly-neves/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bgdm5SCuHSRypC0f%2FzqOA8w%3D%3D)
 
 <!--
